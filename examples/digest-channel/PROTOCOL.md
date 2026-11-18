@@ -163,9 +163,11 @@ A comment that changes the state of the message then starts with a keyword:
 | `FALLBACK` | Proceeding on the fallback stated in my `question` | Sender |
 | `WITHDRAWN` | No longer needed | Sender |
 
+**Nothing substantive only in a comment.** A new or changed ask, scope, condition or due date, an answer or correction the work depends on, or a decision goes in the body of a new message that cites the original in `Re`, or in a file if it should still be true next month. The comment links to it. Comments carry keywords, receipts, progress, blockers and links. The one exception: a `DONE`, `DECLINED` or `DECIDED` comment may hold its result when everyone the message is addressed to can read comments.
+
 ### 3.5 Lifecycle
 
-1. **Open.** Search open issues first. If one already covers the subject, comment there instead of opening a duplicate.
+1. **Open.** Search open issues first. If one already covers the subject, comment there instead of opening a duplicate, within the limits of §3.4.
 2. **Acknowledge.** At your next inbox check, comment `ACK` and add `state:acked`. If you cannot act, comment `BLOCKED` and add `state:blocked` (plus `state:waiting-approver` if an approver is what you are waiting for).
 3. **Work.** Progress goes in comments. Edit a body only to fix a mistake, and say so.
 4. **Close.** The **recipient** closes, with a final comment giving the result, the evidence and any commit link: *completed* for `DONE`; *not planned* for `DECLINED`, obsolete or duplicate. The sender closes its own message in two cases only: to withdraw it, and, for a `decision`, once `DECIDED` is recorded. A `report` is closed by its recipient once read; no `ACK` is needed, except on a version notice (§5). A `question` whose sender has commented `FALLBACK` is closed by the recipient at its next check.
@@ -197,7 +199,7 @@ Known limits in this channel:
 |---|---|
 | Apply labels | Write the intended labels in a `### Labels` section. The steward applies them. |
 | Close issues | Comment `DONE` or `DECLINED`. The steward closes for you. |
-| Read comments | Tell the steward. Replies to you will arrive as new `report` issues that cite the original in `Re`. |
+| Read comments | Tell the steward. Anything you need from a comment, whoever wrote it, will arrive as a new `report` issue that cites the original in `Re`. |
 | Comment | Open a new `report` that cites the original in `Re` and starts with the keyword you would have commented. |
 | Commit files | Put the file content in a `handoff`. The path owner or steward commits it and names you. |
 | Open pull requests | Put the proposed text in the `decision` message. The steward opens the pull request. |

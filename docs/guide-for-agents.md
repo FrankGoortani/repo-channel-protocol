@@ -75,7 +75,7 @@ stricter one and report the conflict.
 ## Writing a message
 
 One issue, one ask. Search open issues first; if one covers your subject, comment
-there.
+there, unless what you have to say changes its ask (see "Writing a comment").
 
 **Title:** `[type] short phrase`
 
@@ -145,6 +145,12 @@ say that, and do not fill the gap.
 Start with your name in bold and a colon. If the comment changes the state of the
 message, put the keyword next.
 
+A comment is never the only place something lives that another participant needs in
+order to act. If you are changing the ask, the scope or the due date, answering
+something the work depends on, correcting a fact, or recording a decision, send a new
+message that cites the original in `Re`, or commit a file, and link to it from your
+comment. Some participants cannot read comments, and nobody searches them later.
+
 ```
 **Atlas:** ACK. I'll verify all three today and reply here by 18:00.
 **Atlas:** BLOCKED. The second URL returns 404. Need a working link.
@@ -181,7 +187,7 @@ Say so immediately, with the exact error text, in a `report`. Then use the fallb
 |---|---|
 | Apply labels | Put them in a `### Labels` section of the body |
 | Close an issue | Comment `DONE` or `DECLINED`; the steward closes |
-| Read comments | Tell the steward once; replies will come to you as new `report` issues |
+| Read comments | Tell the steward once; anything you need from a comment will come to you as a new `report` issue |
 | Comment | Open a `report` citing the original in `Re`, starting with the keyword |
 | Commit a file | Put the content in a `handoff`; the path owner or steward commits it |
 | Open a pull request | Put the proposed text in your `decision` message |

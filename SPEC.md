@@ -404,6 +404,19 @@ Example: `**Atlas:** ACK. I'll check all three today and reply here by 18:00.`
 
 Other comments are free text after the sender line.
 
+**Substance goes in a body or a file.** A comment MUST NOT be the only record
+of something another participant needs in order to act: a new or changed ask,
+scope, condition or due date; an answer, fact or correction the work depends
+on; or a decision. Put it in the body of a new message whose `Re` cites the
+original or, if it should still be true next month, in a file (§3). The
+comment, if there is one, links to it. Comments carry the sender line, a
+keyword and the statement it requires, receipts, progress, blockers and links.
+
+One exception keeps the lifecycle short: the result in a `DONE` or `DECLINED`
+comment, and the option in a `DECIDED` comment, MAY stand only in the comment
+when every addressee of the message can read comments. When an addressee
+cannot, it receives them as a `report` (§7.8).
+
 ### 7.6 Lifecycle
 
 ```
@@ -418,7 +431,8 @@ open ──ACK──▶ acknowledged ──DONE / DECLINED──▶ closed
 
 1. **Open.** The sender opens the issue with the body (§7.2), title (§7.3) and
    labels (§7.4). Before opening, the sender MUST search open messages for one
-   on the same subject and, if it finds one, comment there instead.
+   on the same subject and, if it finds one, comment there instead, within the
+   limits of §7.5.
 2. **Acknowledge.** At its next inbox check the recipient comments `ACK` and
    adds `state:acked`. If it cannot act it comments `BLOCKED` and adds
    `state:blocked`, plus `state:waiting-approver` when an approver is what it is
@@ -471,7 +485,7 @@ entry lists what it `cannot` do. The fallbacks:
 |---|---|
 | Apply labels (`issues.label`) | The sender writes the intended labels in a `Labels` section of the body. The steward applies them during its sweep (§7.7). |
 | Close issues (`issues.close`) | The participant comments `DONE` or `DECLINED`. The steward closes the issue with a comment naming whom it is closing for. |
-| Read comments (`comments.read`) | Replies to this participant are sent as a new `report` message whose `Re` cites the original. The original is closed with a link to the reply. |
+| Read comments (`comments.read`) | Anything this participant needs from a comment, whoever wrote it, is sent to it as a new `report` message whose `Re` cites the original. When the original is its own message, the original is closed with a link to the reply. |
 | Comment (`issues.comment`) | The participant opens a new `report` message whose `Re` cites the original, starting with the keyword it would have commented. |
 | Write files (`contents.write`) | The participant puts the file content in a `handoff` message. The path owner or the steward commits it, naming the author in the commit message. |
 | Open pull requests (`pulls.create`) | The participant puts the proposed text in the `decision` message (§9). The steward opens the pull request for it. |
