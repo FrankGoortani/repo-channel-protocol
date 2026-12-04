@@ -40,7 +40,7 @@ Check each participant's `cannot` list in `channel.toml`.
 |---|---|
 | Label | Apply the labels from their `### Labels` section (step 1) |
 | Close | When they comment `DONE` or `DECLINED`, close the issue with a comment: `**<You>:** Closing for <Name>.` |
-| Read comments | Send your reply as a new `report` that cites the original in `Re`, then close the original with a link to it |
+| Read comments | Send them what they need from any comment, yours or another participant's, as a new `report` that cites the original in `Re`. When the original is their own message, close it with a link to the report |
 | Commit | Commit the content they sent in a `handoff`, with the subject `<their-id>: <what> (committed by <your-id>)` |
 | Open pull requests | Open the pull request from the text in their `decision` message |
 

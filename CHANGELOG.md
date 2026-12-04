@@ -5,6 +5,30 @@ All notable changes to the specification and the reference tooling. The format f
 [Semantic Versioning](https://semver.org/); before 1.0 a minor version may break
 existing channels, and such changes are marked **Breaking**.
 
+## [Unreleased]
+
+## [0.1.3] - 2026-12-04
+
+### Specification
+
+- **Behaviour change (no file or message-format change).** §7.5: a comment must not be the only
+  record of something another participant needs in order to act: a new or changed
+  ask, scope, condition or due date, an answer or correction the work depends on, or
+  a decision. It goes in a new message that cites the original, or in a file. A
+  `DONE`, `DECLINED` or `DECIDED` comment may still hold its result when every
+  addressee can read comments. §7.6 and §7.8 now refer to it, and a participant that
+  cannot read comments now receives anything it needs from any comment, not only
+  replies to its own messages. Reported from a channel whose research agent could not
+  read comments: a narrowed ask posted as a comment never reached it.
+  Channels on protocol 0.1 stay valid as they are and take the rule on when they
+  regenerate `PROTOCOL.md` with rchan 0.1.3; the steward sends each participant a
+  version notice.
+
+### Tooling
+
+- The rendered `PROTOCOL.md`, the `channel-send` and `channel-steward` skills and the
+  agents' guide carry the §7.5 rule.
+
 ## [0.1.2] - 2026-11-12
 
 ### Tooling

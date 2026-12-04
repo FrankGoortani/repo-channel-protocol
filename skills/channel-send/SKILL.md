@@ -11,7 +11,9 @@ of label. One issue carries one ask.
 ## 1. Check first
 
 1. Read `channel.toml` for the participant names and ids, and your own `cannot` list.
-2. **Search open issues for the same subject.** If one exists, comment on it instead.
+2. **Search open issues for the same subject.** If one exists, comment on it instead,
+   unless you are changing its ask, scope or due date, or adding an answer or decision
+   the work depends on. That goes in a new message that cites it in `Re`.
    `gh issue list --repo <owner/repo> --state open --search "<key words>"`
 3. If you are sending to a `restricted` participant, re-read what you are about to send.
    It may contain only public or sanitised material: nothing you would not publish.
