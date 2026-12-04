@@ -1,6 +1,6 @@
 # Repo Channel Protocol
 
-**Version:** 0.1.0 (draft)
+**Version:** 0.1.3 (draft)
 **Status:** Working draft. Open for comment and expected to change before 1.0.
 **Editor:** Frank Goortani
 **Licence:** Apache-2.0
